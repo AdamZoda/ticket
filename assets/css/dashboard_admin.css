@@ -1,0 +1,107 @@
+/* Dashboard Admin - Design avancé */
+.admin-dashboard-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 40px 32px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e3f0ff 100%);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(41,98,255,0.10);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.admin-dashboard-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1a237e;
+  margin-bottom: 32px;
+  text-align: left;
+  letter-spacing: 1px;
+}
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 32px;
+}
+.admin-stat-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(41,98,255,0.07);
+  padding: 32px 24px;
+  text-align: center;
+  transition: box-shadow 0.3s, transform 0.2s;
+  position: relative;
+}
+.admin-stat-card:hover {
+  box-shadow: 0 8px 32px rgba(41,98,255,0.15);
+  transform: translateY(-4px) scale(1.03);
+}
+.admin-stat-number {
+  font-size: 2.3rem;
+  color: #2962ff;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.admin-stat-label {
+  color: #6c757d;
+  font-size: 1.05rem;
+  margin-top: 8px;
+  letter-spacing: 0.5px;
+}
+.admin-ticket-list {
+  margin-top: 24px;
+}
+.admin-ticket-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(41,98,255,0.07);
+  padding: 20px 18px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-left: 4px solid #2962ff;
+  transition: box-shadow 0.3s, border-color 0.3s;
+}
+.admin-ticket-card:hover {
+  box-shadow: 0 4px 16px rgba(41,98,255,0.12);
+  border-color: #1a237e;
+}
+.admin-ticket-title {
+  font-weight: 700;
+  color: #2962ff;
+  font-size: 1.1rem;
+}
+.admin-ticket-meta {
+  color: #6c757d;
+  font-size: 0.98rem;
+}
+.admin-ticket-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+.admin-btn {
+  background: linear-gradient(135deg, #2962ff 0%, #1a237e 100%);
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 6px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(41,98,255,0.10);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+.admin-btn:hover {
+  background: linear-gradient(135deg, #1a237e 0%, #2962ff 100%);
+  transform: translateY(-2px);
+}
+@media (max-width: 900px) {
+  .admin-dashboard-container {
+    padding: 18px 4px;
+  }
+  .admin-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

@@ -1,0 +1,101 @@
+/* Création Ticket - Design avancé */
+.create-ticket-container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: linear-gradient(135deg, #fff 0%, #e3f0ff 100%);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(41,98,255,0.10);
+  padding: 36px 28px;
+  animation: fadeIn 0.5s ease;
+}
+.create-ticket-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1a237e;
+  margin-bottom: 24px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+.ticket-form-group {
+  margin-bottom: 22px;
+}
+.ticket-form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1a237e;
+}
+.ticket-form-group input,
+.ticket-form-group textarea,
+.ticket-form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid #dee2e6;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #f8f9fa;
+  color: #333;
+  transition: border-color 0.3s;
+}
+.ticket-form-group input:focus,
+.ticket-form-group textarea:focus,
+.ticket-form-group select:focus {
+  border-color: #2962ff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(41,98,255,0.12);
+}
+.ticket-form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+.ticket-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 18px;
+}
+.btn-create-ticket {
+  background: linear-gradient(135deg, #2962ff 0%, #1a237e 100%);
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 6px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(41,98,255,0.10);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+.btn-create-ticket:hover {
+  background: linear-gradient(135deg, #1a237e 0%, #2962ff 100%);
+  transform: translateY(-2px);
+}
+.btn-cancel-ticket {
+  background: #6c757d;
+  color: #fff;
+  font-weight: 500;
+  padding: 12px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+.btn-cancel-ticket:hover {
+  background: #545b62;
+  transform: translateY(-2px);
+}
+@media (max-width: 600px) {
+  .create-ticket-container {
+    padding: 18px 8px;
+  }
+  .create-ticket-title {
+    font-size: 1.3rem;
+  }
+  .ticket-form-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

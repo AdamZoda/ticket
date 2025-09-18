@@ -1,0 +1,21 @@
+ticket_app/
+├── includes/
+│   ├── db.php
+│   └── functions.php
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── main.js
+├── index.php           (Redirection vers login)
+├── login.php
+├── register.php
+├── dashboard_admin.php
+├── dashboard_user.php
+├── tickets_create.php
+├── tickets_list.php
+├── tickets_view.php
+├── profile.php
+├── settings.php
+├── notifications.php
+└── logout.php

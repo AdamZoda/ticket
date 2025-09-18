@@ -1,0 +1,49 @@
+/* Vue Ticket - Design avancé */
+.ticket-view-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: linear-gradient(135deg, #fff 0%, #e3f0ff 100%);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(41,98,255,0.10);
+  padding: 36px 28px;
+}
+.ticket-view-title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #1a237e;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+.ticket-view-meta {
+  color: #6c757d;
+  font-size: 0.98rem;
+  margin-bottom: 18px;
+}
+.ticket-view-content {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(41,98,255,0.07);
+}
+.ticket-view-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+.ticket-message {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(41,98,255,0.07);
+  padding: 14px 12px;
+  margin-bottom: 12px;
+}
+.ticket-message .sender {
+  font-weight: 600;
+  color: #2962ff;
+}
+@media (max-width: 700px) {
+  .ticket-view-container {
+    padding: 12px 2px;
+  }
+}
